@@ -55,9 +55,12 @@ function App() {
       <div className="max-w-xl mx-auto">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-slate-900 mb-2">
-            South African ID Validator
-          </h1>
+          <div className="flex items-center justify-center gap-3 mb-2">
+            <span className="text-4xl" role="img" aria-label="South African flag">🇿🇦</span>
+            <h1 className="text-3xl font-bold text-slate-900">
+              South African ID Validator
+            </h1>
+          </div>
           <p className="text-slate-600">
             Validate SA ID numbers and extract citizen information
           </p>
